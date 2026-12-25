@@ -4,12 +4,12 @@ tier = 2
 stability = "scaffold"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "SigmaOS SigmaOS-session-logger component"
+description = "Session and command audit logger — login/logout event journal, last(1)-style session queries, audit trail (systemd-logind-inspired)"
 upstream = []
 
 [contract]
-provides = ["component"]
-depends_on = []
+provides = ["sigmaos-session-logger"]
+depends_on = ["SigmaOS-system"]
 
 [maturity]
 status = "Scaffold"

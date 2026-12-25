@@ -1,12 +1,12 @@
 # SigmaOS-session-logger
 
-SigmaOS SigmaOS-session-logger component
+Session and command audit logger — login/logout event journal, last(1)-style session queries, audit trail (systemd-logind-inspired)
 
 - **Category:** System Services
 - **Engine:** session-logger
 - **Tier:** 2
 - **Language:** Rust
-- **Provides:** component
+- **Provides:** `sigmaos-session-logger`
 
 Part of the [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS)
 multi-repository component ecosystem.
