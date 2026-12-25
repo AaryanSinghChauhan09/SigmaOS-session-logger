@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-session-logger
 - **Description:** Session and command audit logger — login/logout event journal, last(1)-style session queries, audit trail (systemd-logind-inspired)
-- **Implementation:** Rust — 7 source file(s), ~624 LOC + 1 shell script(s), ~76 LOC
-- **Language:** rust · **Maturity:** Scaffold
-- **Tests:** `tests/` present · **CI workflows:** 2
+- **Implementation:** Rust — 6 source file(s), ~1019 LOC + 1 shell script(s), ~76 LOC
+- **Language:** rust · **Maturity:** Beta
+- **Tests:** no `tests/` dir · **CI workflows:** 2
 - **Last commit:** chore: onboard scaffold to fleet standard (2026-12-25)
-- **Working tree:** 5 uncommitted change(s)
+- **Working tree:** 13 uncommitted change(s)
 
 ## Connection status
 
@@ -25,11 +25,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `Scaffold`
-- **Next milestone:** Hardware and runtime integration
-- **Test evidence:** Compiles and passes AAA unit tests
-- Declared next milestone: Hardware and runtime integration
-- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
+- **Declared maturity:** `Beta`
+- **Next milestone:** watch/inotify tail mode, wtmp/utmp bridge, remote shipping
+- **Test evidence:** 8 tests green (store append/query/rotation/corrupt-tail, event filter, session derivation, summary, facade); CLI e2e verified
+- Declared next milestone: watch/inotify tail mode, wtmp/utmp bridge, remote shipping
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development

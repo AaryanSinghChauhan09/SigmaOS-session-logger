@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-session-logger"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "Session and command audit logger — login/logout event journal, last(1)-style session queries, audit trail (systemd-logind-inspired)"
@@ -12,6 +12,6 @@ provides = ["sigmaos-session-logger"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "8 tests green (store append/query/rotation/corrupt-tail, event filter, session derivation, summary, facade); CLI e2e verified"
+next_milestone = "watch/inotify tail mode, wtmp/utmp bridge, remote shipping"
