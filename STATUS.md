@@ -23,3 +23,16 @@
 ## 4. Honest limits
 
 Log directory defaults to `/var/log/sigmaos-audit` (or `--log-dir`/`SIGMAOS_AUDIT_DIR`); no daemon/watch mode yet — callers invoke the CLI or library per event. Not a syscall-level auditd replacement.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Beta`
+- **Next milestone:** watch/inotify tail mode, wtmp/utmp bridge, remote shipping
+- **Test evidence:** 8 tests green (store append/query/rotation/corrupt-tail, event filter, session derivation, summary, facade); CLI e2e verified
+- Declared next milestone: watch/inotify tail mode, wtmp/utmp bridge, remote shipping
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
