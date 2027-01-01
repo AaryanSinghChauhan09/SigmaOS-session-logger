@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-session-logger
 - **Description:** Session and command audit logger — login/logout event journal, last(1)-style session queries, audit trail (systemd-logind-inspired)
-- **Implementation:** Rust — 6 source file(s), ~1019 LOC + 1 shell script(s), ~76 LOC
+- **Implementation:** Rust — 6 source file(s), ~1019 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** no `tests/` dir · **CI workflows:** 2
-- **Last commit:** chore: onboard scaffold to fleet standard (2026-12-25)
-- **Working tree:** 13 uncommitted change(s)
+- **Last commit:** docs(wiki): add _Sidebar.md navigation generated from wiki pages (2027-01-01)
+- **Working tree:** clean
 
 ## Connection status
 
