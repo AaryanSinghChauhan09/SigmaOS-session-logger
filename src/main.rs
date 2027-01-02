@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! `sigmaos-session-logger` — audit log CLI.
 
 use sigmaos_session_logger_lib::{EventFilter, EventKind, LogEvent, SessionLogger};
