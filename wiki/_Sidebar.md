@@ -1,6 +1,7 @@
 ## SigmaOS-session-logger
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-session-logger — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-session-logger — Regression Matrix
 - [SIGMAOS-SESSION-LOGGER_Wiki](SIGMAOS-SESSION-LOGGER_Wiki.md) — SigmaOS-SigmaOS-session-logger Component Wiki
 
